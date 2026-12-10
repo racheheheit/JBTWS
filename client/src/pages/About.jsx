@@ -100,19 +100,19 @@ export const About = () => {
 
       {/* Main Profile & Background */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-        <div className="lg:col-span-7 bg-white border border-[#DDD8CA] rounded-2xl p-8 shadow-sm space-y-4">
-          <span className="text-xs font-bold uppercase tracking-widest text-[#126A73]">
+        <div className="lg:col-span-7 bg-white border border-[#EAE5D8] rounded-2xl p-8 shadow-xs space-y-4">
+          <span className="text-xs font-bold uppercase tracking-widest text-[#C98A18]">
             {isHindi ? 'हमारी पृष्ठभूमि' : 'Our Background & Mission'}
           </span>
-          <h3 className={`h3-title text-[#173F3A] ${isHindi ? 'font-display-hi' : 'font-display-en'}`}>
+          <h3 className={`h3-title text-[#162B28] ${isHindi ? 'font-display-hi' : 'font-display-en'}`}>
             {isHindi ? 'जड़ों का सम्मान, समुदाय का विकास' : 'Preserving Heritage, Serving Society'}
           </h3>
-          <p className="text-[#202625] text-base leading-relaxed">
+          <p className="text-[#2F3D3A] text-base leading-relaxed">
             {isHindi
               ? "जौनसार बावर जनजातीय कल्याण समिति, दिल्ली एक गैर-राजनीतिक सामुदायिक कल्याण संगठन है। यह समिति दिल्ली और एनसीआर में रहने वाले जौनसार-बावर (उत्तराखंड) के लोगों को एक मंच पर लाती है। हमारा मुख्य उद्देश्य अपनी विशिष्ट सांस्कृतिक धरोहर का संरक्षण करना तथा स्वास्थ्य, शिक्षा और सामाजिक विकास के क्षेत्र में ठोस काम करना है।"
               : "Jaunsar Bawar Janjatiya Kalyan Samiti, Delhi is a non-political community welfare organization established to bring together people hailing from the Jaunsar-Bawar region of Dehradun district, Uttarakhand, who reside in Delhi. The Samiti acts as an anchor for cultural preservation, healthcare relief, educational enhancement, and environmental awareness."}
           </p>
-          <p className="text-[#202625] text-base leading-relaxed">
+          <p className="text-[#2F3D3A] text-base leading-relaxed">
             {isHindi
               ? "समिति समय-समय पर निःशुल्क चिकित्सा शिविरों (जैसे 17वां नि:शुल्क चिकित्सा शिविर), छात्र सहायता कार्यक्रमों, स्वच्छता अभियानों और सांस्कृतिक सम्मेलनों का सफल आयोजन करती आ रही है।"
               : "Over the years, the Samiti has regularly conducted health checkup initiatives (including the landmark 17th Free Medical Camp), student mentoring sessions, environmental cleanliness drives, and annual Pahari cultural meets."}
@@ -120,39 +120,39 @@ export const About = () => {
         </div>
 
         {/* Official Registration & References */}
-        <div className="lg:col-span-5 bg-[#173F3A] text-[#F7F3E8] rounded-2xl p-8 border border-[#DDD8CA]/30 space-y-6 shadow-xl">
-          <div className="flex items-center gap-3 border-b border-[#DDD8CA]/20 pb-4">
-            <ShieldCheck className="w-8 h-8 text-[#D5A33A] shrink-0" />
+        <div className="lg:col-span-5 bg-gradient-to-br from-[#162B28] to-[#1B3F36] text-[#FCFBF7] rounded-2xl p-8 border border-[#2A5349] space-y-6 shadow-xl">
+          <div className="flex items-center gap-3 border-b border-[#DCE7E4]/20 pb-4">
+            <ShieldCheck className="w-8 h-8 text-[#F0B941] shrink-0" />
             <div>
-              <h4 className="text-base font-bold text-[#D5A33A]">
+              <h4 className="text-base font-bold text-[#F0B941]">
                 {isHindi ? 'संस्थागत विवरण' : 'Organization Details'}
               </h4>
-              <p className="text-xs text-[#DDD8CA]/80">Official MoA & Registration</p>
+              <p className="text-xs text-[#DCE7E4]/80">Official MoA & Registration</p>
             </div>
           </div>
 
           <div className="space-y-3.5 text-xs">
             <div>
-              <span className="text-[#DDD8CA]/70 block mb-0.5">Official Name (English):</span>
-              <p className="font-semibold text-[#F7F3E8]">JAUNSAR BAWAR TRIBAL WELFARE SOCIETY, DELHI</p>
+              <span className="text-[#DCE7E4]/70 block mb-0.5">Official Name (English):</span>
+              <p className="font-semibold text-[#FCFBF7]">JAUNSAR BAWAR TRIBAL WELFARE SOCIETY, DELHI</p>
             </div>
             <div>
-              <span className="text-[#DDD8CA]/70 block mb-0.5">Official Name (Hindi):</span>
-              <p className="font-semibold text-[#D5A33A] font-body-hi">जौनसार बावर जनजातीय कल्याण समिति, दिल्ली</p>
+              <span className="text-[#DCE7E4]/70 block mb-0.5">Official Name (Hindi):</span>
+              <p className="font-semibold text-[#F0B941] font-body-hi">जौनसार बावर जनजातीय कल्याण समिति, दिल्ली</p>
             </div>
             <div>
-              <span className="text-[#DDD8CA]/70 block mb-0.5">Registration Framework:</span>
-              <p className="font-semibold text-[#F7F3E8]">Societies Registration Act, 1860 (NCT of Delhi)</p>
+              <span className="text-[#DCE7E4]/70 block mb-0.5">Registration Framework:</span>
+              <p className="font-semibold text-[#FCFBF7]">Societies Registration Act, 1860 (NCT of Delhi)</p>
             </div>
             <div>
-              <span className="text-[#DDD8CA]/70 block mb-0.5">Registered Office Address:</span>
-              <p className="font-semibold text-[#F7F3E8] leading-relaxed">
+              <span className="text-[#DCE7E4]/70 block mb-0.5">Registered Office Address:</span>
+              <p className="font-semibold text-[#FCFBF7] leading-relaxed">
                 D-11, FIRST FLOOR, DELHI CITIZEN CGHS LIMITED, PLOT NO-24, SECTOR-13, ROHINI, Rohini Sector 13, North West Delhi, Delhi, 110085
               </p>
             </div>
             <div>
-              <span className="text-[#DDD8CA]/70 block mb-0.5">Primary Native Region:</span>
-              <p className="font-semibold text-[#F7F3E8]">Jaunsar-Bawar, District Dehradun, Uttarakhand</p>
+              <span className="text-[#DCE7E4]/70 block mb-0.5">Primary Native Region:</span>
+              <p className="font-semibold text-[#FCFBF7]">Jaunsar-Bawar, District Dehradun, Uttarakhand</p>
             </div>
           </div>
         </div>
@@ -161,35 +161,35 @@ export const About = () => {
       {/* Core Objectives / Aims */}
       <div className="space-y-8">
         <div className="text-center max-w-3xl mx-auto">
-          <h3 className={`h2-title text-[#173F3A] ${isHindi ? 'font-display-hi' : 'font-display-en'}`}>
+          <h3 className={`h2-title text-[#162B28] ${isHindi ? 'font-display-hi' : 'font-display-en'}`}>
             {isHindi ? 'हमारे मुख्य उद्देश्य (Aims & Objects)' : 'Our Main Objectives (Aims & Objects)'}
           </h3>
-          <p className="text-xs md:text-sm text-[#66706D] mt-2">
+          <p className="text-xs md:text-sm text-[#5D6E6A] mt-2">
             {isHindi
               ? 'समिति के संस्थापन ज्ञापन (Memorandum of Association) के क्लॉज 3 के तहत घोषित आधिकारिक लक्ष्य एवं उद्देश्य।'
               : 'Official aims and objects set forth under Clause 3 of the Memorandum of Association.'}
           </p>
         </div>
 
-        <div className="bg-white border border-[#DDD8CA] rounded-2xl shadow-sm divide-y divide-[#DDD8CA]/60 overflow-hidden">
+        <div className="bg-white border border-[#EAE5D8] rounded-2xl shadow-xs divide-y divide-[#EAE5D8] overflow-hidden">
           {objectives.map((obj, i) => (
             <div
               key={i}
-              className="p-5 sm:p-6 transition-colors hover:bg-[#FAF7EF]/60 flex items-start gap-4 sm:gap-5"
+              className="p-5 sm:p-6 transition-colors hover:bg-[#FCF9F0] flex items-start gap-4 sm:gap-5"
             >
               {/* Numeric pointer (1, 2, 3...) */}
               <div className="shrink-0 mt-0.5">
-                <span className="inline-flex items-center justify-center w-7 h-7 rounded-full bg-[#173F3A] text-[#FAF7EF] font-mono font-bold text-xs tracking-wider shadow-xs">
+                <span className="inline-flex items-center justify-center w-7 h-7 rounded-full bg-[#1B4D3E] text-[#F0B941] font-mono font-bold text-xs tracking-wider shadow-xs">
                   {i + 1}
                 </span>
               </div>
 
               {/* Content pointer */}
               <div className="space-y-1.5 flex-1">
-                <h4 className={`text-base sm:text-lg font-semibold text-[#173F3A] leading-snug ${isHindi ? 'font-display-hi' : 'font-display-en'}`}>
+                <h4 className={`text-base sm:text-lg font-semibold text-[#162B28] leading-snug ${isHindi ? 'font-display-hi' : 'font-display-en'}`}>
                   {isHindi ? obj.titleHi : obj.titleEn}
                 </h4>
-                <p className="text-xs sm:text-sm text-[#4A5552] leading-relaxed">
+                <p className="text-xs sm:text-sm text-[#2F3D3A] leading-relaxed">
                   {isHindi ? obj.descHi : obj.descEn}
                 </p>
               </div>

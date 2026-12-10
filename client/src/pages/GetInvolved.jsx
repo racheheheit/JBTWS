@@ -40,15 +40,15 @@ export const GetInvolved = () => {
         subtitleHindi="स्वास्थ्य शिविरों, शिक्षा अभियानों, सांस्कृतिक संरक्षण और पर्यावरण गतिविधियों में अपना योगदान दें।"
       />
 
-      <div className="max-w-3xl mx-auto bg-white border border-[#DDD8CA] rounded-3xl p-8 md:p-12 shadow-sm">
-        <h3 className={`h3-title text-[#173F3A] mb-6 flex items-center gap-2 ${isHindi ? 'font-display-hi' : 'font-display-en'}`}>
-          <UserPlus className="w-5 h-5 text-[#126A73]" />
+      <div className="max-w-3xl mx-auto bg-white border border-[#EAE5D8] rounded-3xl p-8 md:p-12 shadow-xs">
+        <h3 className={`h3-title text-[#162B28] mb-6 flex items-center gap-2 ${isHindi ? 'font-display-hi' : 'font-display-en'}`}>
+          <UserPlus className="w-5 h-5 text-[#1B4D3E]" />
           <span>{isHindi ? 'स्वयंसेवक पंजीकरण फॉर्म' : 'Volunteer Registration Form'}</span>
         </h3>
 
         {status.success && (
-          <div className="mb-6 p-4 bg-[#F7F3E8] border border-[#DDD8CA] rounded-xl text-[#173F3A] text-xs flex items-center gap-2">
-            <CheckCircle2 className="w-5 h-5 text-[#126A73] shrink-0" />
+          <div className="mb-6 p-4 bg-[#F5F2EA] border border-[#EAE5D8] rounded-xl text-[#162B28] text-xs flex items-center gap-2">
+            <CheckCircle2 className="w-5 h-5 text-[#1B4D3E] shrink-0" />
             <span>{status.msg}</span>
           </div>
         )}
@@ -56,7 +56,7 @@ export const GetInvolved = () => {
         <form onSubmit={handleSubmit} className="space-y-5 text-xs">
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label className="block font-semibold text-[#202625] mb-1">
+              <label className="block font-semibold text-[#2F3D3A] mb-1">
                 {isHindi ? 'पूरा नाम *' : 'Full Name *'}
               </label>
               <input
@@ -64,13 +64,13 @@ export const GetInvolved = () => {
                 required
                 value={formData.name}
                 onChange={e => setFormData({ ...formData, name: e.target.value })}
-                className="w-full px-3.5 py-2.5 bg-[#F7F3E8]/50 border border-[#DDD8CA] rounded-xl focus:bg-white focus:outline-none focus:border-[#126A73]"
+                className="w-full px-3.5 py-2.5 bg-[#FCFBF7] border border-[#EAE5D8] rounded-xl focus:bg-white focus:outline-none focus:border-[#1B4D3E]"
                 placeholder="Enter full name"
               />
             </div>
 
             <div>
-              <label className="block font-semibold text-[#202625] mb-1">
+              <label className="block font-semibold text-[#2F3D3A] mb-1">
                 {isHindi ? 'ईमेल *' : 'Email Address *'}
               </label>
               <input
@@ -78,7 +78,7 @@ export const GetInvolved = () => {
                 required
                 value={formData.email}
                 onChange={e => setFormData({ ...formData, email: e.target.value })}
-                className="w-full px-3.5 py-2.5 bg-[#F7F3E8]/50 border border-[#DDD8CA] rounded-xl focus:bg-white focus:outline-none focus:border-[#126A73]"
+                className="w-full px-3.5 py-2.5 bg-[#FCFBF7] border border-[#EAE5D8] rounded-xl focus:bg-white focus:outline-none focus:border-[#1B4D3E]"
                 placeholder="email@example.com"
               />
             </div>
@@ -86,7 +86,7 @@ export const GetInvolved = () => {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label className="block font-semibold text-[#202625] mb-1">
+              <label className="block font-semibold text-[#2F3D3A] mb-1">
                 {isHindi ? 'फोन नंबर *' : 'Phone Number *'}
               </label>
               <input
@@ -94,13 +94,13 @@ export const GetInvolved = () => {
                 required
                 value={formData.phone}
                 onChange={e => setFormData({ ...formData, phone: e.target.value })}
-                className="w-full px-3.5 py-2.5 bg-[#F7F3E8]/50 border border-[#DDD8CA] rounded-xl focus:bg-white focus:outline-none focus:border-[#126A73]"
+                className="w-full px-3.5 py-2.5 bg-[#FCFBF7] border border-[#EAE5D8] rounded-xl focus:bg-white focus:outline-none focus:border-[#1B4D3E]"
                 placeholder="+91 9876543210"
               />
             </div>
 
             <div>
-              <label className="block font-semibold text-[#202625] mb-1">
+              <label className="block font-semibold text-[#2F3D3A] mb-1">
                 {isHindi ? 'शहर / राज्य *' : 'City / Residence *'}
               </label>
               <input
@@ -108,20 +108,20 @@ export const GetInvolved = () => {
                 required
                 value={formData.city}
                 onChange={e => setFormData({ ...formData, city: e.target.value })}
-                className="w-full px-3.5 py-2.5 bg-[#F7F3E8]/50 border border-[#DDD8CA] rounded-xl focus:bg-white focus:outline-none focus:border-[#126A73]"
+                className="w-full px-3.5 py-2.5 bg-[#FCFBF7] border border-[#EAE5D8] rounded-xl focus:bg-white focus:outline-none focus:border-[#1B4D3E]"
                 placeholder="Delhi / Dehradun"
               />
             </div>
           </div>
 
           <div>
-            <label className="block font-semibold text-[#202625] mb-1">
+            <label className="block font-semibold text-[#2F3D3A] mb-1">
               {isHindi ? 'योगदान का मुख्य क्षेत्र *' : 'Area of Interest *'}
             </label>
             <select
               value={formData.areaOfInterest}
               onChange={e => setFormData({ ...formData, areaOfInterest: e.target.value })}
-              className="w-full px-3.5 py-2.5 bg-[#F7F3E8]/50 border border-[#DDD8CA] rounded-xl focus:bg-white focus:outline-none focus:border-[#126A73]"
+              className="w-full px-3.5 py-2.5 bg-[#FCFBF7] border border-[#EAE5D8] rounded-xl focus:bg-white focus:outline-none focus:border-[#1B4D3E]"
             >
               <option value="Healthcare">Healthcare & Free Medical Camps</option>
               <option value="Education">Education & Mentorship Programs</option>
@@ -133,14 +133,14 @@ export const GetInvolved = () => {
           </div>
 
           <div>
-            <label className="block font-semibold text-[#202625] mb-1">
+            <label className="block font-semibold text-[#2F3D3A] mb-1">
               {isHindi ? 'संदेश / अतिरिक्त जानकारी' : 'Message / Additional Details'}
             </label>
             <textarea
               rows={4}
               value={formData.message}
               onChange={e => setFormData({ ...formData, message: e.target.value })}
-              className="w-full px-3.5 py-2.5 bg-[#F7F3E8]/50 border border-[#DDD8CA] rounded-xl focus:bg-white focus:outline-none focus:border-[#126A73]"
+              className="w-full px-3.5 py-2.5 bg-[#FCFBF7] border border-[#EAE5D8] rounded-xl focus:bg-white focus:outline-none focus:border-[#1B4D3E]"
               placeholder="Tell us about your background or how you wish to help..."
             />
           </div>
@@ -148,7 +148,7 @@ export const GetInvolved = () => {
           <button
             type="submit"
             disabled={status.loading}
-            className="w-full py-3 px-6 text-xs font-bold text-white bg-[#126A73] hover:bg-[#126A73]/90 rounded-xl transition-all flex items-center justify-center gap-2 shadow"
+            className="w-full py-3 px-6 text-xs font-bold text-[#162B28] bg-[#F0B941] hover:bg-[#F7C85C] rounded-full transition-all flex items-center justify-center gap-2 shadow"
           >
             <Send className="w-4 h-4" />
             <span>{status.loading ? 'Submitting...' : (isHindi ? 'आवेदन भेजें' : 'Submit Application')}</span>

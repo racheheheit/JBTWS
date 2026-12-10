@@ -61,10 +61,10 @@ export const Gallery = () => {
           <button
             key={cat}
             onClick={() => setActiveCategory(cat)}
-            className={`px-3.5 py-1.5 text-xs font-semibold rounded-xl border transition-all ${
+            className={`px-4 py-1.5 text-xs font-semibold rounded-full border transition-all ${
               activeCategory === cat
-                ? 'bg-[#173F3A] text-[#D5A33A] border-[#D5A33A]/40 shadow'
-                : 'bg-white text-[#66706D] border-[#DDD8CA] hover:bg-[#F7F3E8]'
+                ? 'bg-[#162B28] text-[#F0B941] border-[#F0B941]/40 shadow'
+                : 'bg-white text-[#5D6E6A] border-[#EAE5D8] hover:bg-[#F5F2EA]'
             }`}
           >
             {cat}
@@ -74,9 +74,9 @@ export const Gallery = () => {
 
       {/* Masonry / Grid */}
       {loading ? (
-        <div className="text-center py-12 text-xs text-[#66706D]">Loading gallery...</div>
+        <div className="text-center py-12 text-xs text-[#5D6E6A]">Loading gallery...</div>
       ) : filteredItems.length === 0 ? (
-        <div className="text-center py-12 text-xs text-[#66706D]">
+        <div className="text-center py-12 text-xs text-[#5D6E6A]">
           {isHindi ? 'इस श्रेणी में कोई चित्र उपलब्ध नहीं है।' : 'No gallery items available in this category yet.'}
         </div>
       ) : (
@@ -86,15 +86,15 @@ export const Gallery = () => {
               <div
                 key={item._id || idx}
                 onClick={() => setSelectedIndex(idx)}
-                className="group relative cursor-pointer overflow-hidden rounded-2xl border border-[#DDD8CA] shadow-sm hover:shadow-xl transition-all duration-300 aspect-[4/3] bg-black/10"
+                className="group relative cursor-pointer overflow-hidden rounded-2xl border border-[#EAE5D8] shadow-xs hover:shadow-xl transition-all duration-300 aspect-[4/3] bg-[#162B28]"
               >
                 <img
                   src={item.image}
                   alt={item.title}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
-                  <span className="text-[10px] font-mono uppercase tracking-widest text-[#D5A33A]">
+                <div className="absolute inset-0 bg-gradient-to-t from-[#10201E]/85 via-[#10201E]/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
+                  <span className="text-[10px] font-mono uppercase tracking-widest text-[#F0B941]">
                     {item.category}
                   </span>
                   <h4 className="text-sm font-bold text-white leading-snug">

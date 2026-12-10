@@ -14,7 +14,7 @@ export const OurWork = () => {
       titleHi: "निःशुल्क चिकित्सा एवं स्वास्थ्य शिविर",
       descEn: "Organizing free medical checkups, doctor consultations, eye tests, and medicine distribution for underprivileged community members.",
       descHi: "जरूरतमंद सामुदायिक सदस्यों के लिए मुफ्त स्वास्थ्य परामर्श, आंख जांच और मुफ्त दवा वितरण अभियानों का संचालन।",
-      icon: <Heart className="w-5 h-5 text-[#8C2635]" />,
+      icon: <Heart className="w-5 h-5 text-[#A83232]" />,
       tag: "[HEALTHCARE WORK PLACEHOLDER]",
       link: "/healthcare"
     },
@@ -23,7 +23,7 @@ export const OurWork = () => {
       titleHi: "शिक्षा अवसंरचना एवं जागरूकता",
       descEn: "Supporting classroom learning tools, distributing educational materials, and guiding youth towards academic and career advancement.",
       descHi: "कक्षा शिक्षण सामग्री का समर्थन, अध्ययन सामग्री वितरण और युवाओं को करियर मेंटरशिप।",
-      icon: <GraduationCap className="w-5 h-5 text-[#126A73]" />,
+      icon: <GraduationCap className="w-5 h-5 text-[#1B4D3E]" />,
       tag: "[EDUCATION WORK PLACEHOLDER]",
       link: "/education"
     },
@@ -32,7 +32,7 @@ export const OurWork = () => {
       titleHi: "स्वच्छता एवं पर्यावरण संरक्षण अभियान",
       descEn: "Community cleanliness campaigns and tree planting drives encouraging hygiene and environmental sustainability.",
       descHi: "स्वच्छता और पौधरोपण अभियान जो पर्यावरण संतुलन और सामुदायिक स्वास्थ्य को बढ़ावा देते हैं।",
-      icon: <Leaf className="w-5 h-5 text-[#173F3A]" />,
+      icon: <Leaf className="w-5 h-5 text-[#162B28]" />,
       tag: "[ENVIRONMENT WORK PLACEHOLDER]",
       link: "/events"
     },
@@ -41,7 +41,7 @@ export const OurWork = () => {
       titleHi: "सांस्कृतिक संरक्षण एवं उत्सव",
       descEn: "Organizing Pahari cultural meets, traditional folk music/dance showcases, and preserving local heritage.",
       descHi: "पहाड़ी सांस्कृतिक सम्मेलनों, लोक संगीत/नृत्य प्रदर्शनों का आयोजन और विरासत संरक्षण।",
-      icon: <Sparkles className="w-5 h-5 text-[#D5A33A]" />,
+      icon: <Sparkles className="w-5 h-5 text-[#C98A18]" />,
       tag: "[CULTURE WORK PLACEHOLDER]",
       link: "/culture"
     }
@@ -60,7 +60,7 @@ export const OurWork = () => {
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
         {works.map((w, idx) => (
-          <div key={idx} className="bg-white border border-[#DDD8CA] rounded-2xl overflow-hidden card-editorial flex flex-col justify-between">
+          <div key={idx} className="bg-white border border-[#EAE5D8] rounded-2xl overflow-hidden card-editorial flex flex-col justify-between">
             <div>
               <ImagePlaceholder
                 tag={w.tag}
@@ -71,12 +71,12 @@ export const OurWork = () => {
               />
               <div className="p-6 space-y-3">
                 <div className="flex items-center gap-2">
-                  <div className="p-2 rounded-lg bg-[#F7F3E8] border border-[#DDD8CA]">{w.icon}</div>
-                  <h3 className={`h3-title text-[#173F3A] ${isHindi ? 'font-display-hi' : 'font-display-en'}`}>
+                  <div className="p-2 rounded-xl bg-[#F5F2EA] border border-[#EAE5D8]">{w.icon}</div>
+                  <h3 className={`h3-title text-[#162B28] ${isHindi ? 'font-display-hi' : 'font-display-en'}`}>
                     {isHindi ? w.titleHi : w.titleEn}
                   </h3>
                 </div>
-                <p className="text-xs text-[#66706D] leading-relaxed">
+                <p className="text-xs text-[#5D6E6A] leading-relaxed">
                   {isHindi ? w.descHi : w.descEn}
                 </p>
               </div>
@@ -84,7 +84,7 @@ export const OurWork = () => {
             <div className="p-6 pt-0">
               <Link
                 to={w.link}
-                className="inline-flex items-center gap-1 text-xs font-bold text-[#126A73] hover:text-[#173F3A]"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1B4D3E] hover:text-[#C98A18]"
               >
                 <span>{isHindi ? 'विस्तार से देखें' : 'Learn More'}</span>
                 <ArrowRight className="w-3.5 h-3.5" />

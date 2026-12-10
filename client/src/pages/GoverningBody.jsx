@@ -251,27 +251,27 @@ export const GoverningBody = () => {
 
       {/* Tabs */}
       <div className="flex justify-center">
-        <div className="inline-flex p-1.5 bg-[#FAF7EF] border border-[#DDD8CA] rounded-2xl shadow-xs">
+        <div className="inline-flex p-1.5 bg-[#F5F2EA] border border-[#EAE5D8] rounded-full shadow-xs">
           <Link
             to="/governing-body/present"
-            className={`flex items-center gap-2 px-6 py-2.5 rounded-xl text-xs md:text-sm font-mono font-bold tracking-wider transition-all ${
+            className={`flex items-center gap-2 px-6 py-2.5 rounded-full text-xs md:text-sm font-mono font-bold tracking-wider transition-all ${
               activeTab === 'present'
-                ? 'bg-[#1C3A3A] text-[#FAF7EF] shadow-md'
-                : 'text-[#49605C] hover:text-[#1C3A3A] hover:bg-[#DDD8CA]/30'
+                ? 'bg-[#162B28] text-[#FCFBF7] shadow-md'
+                : 'text-[#5D6E6A] hover:text-[#162B28] hover:bg-white/70'
             }`}
           >
-            <ShieldCheck className="w-4 h-4 text-[#BE9A5B]" />
+            <ShieldCheck className="w-4 h-4 text-[#F0B941]" />
             <span>{isHindi ? 'वर्तमान कार्यकारिणी' : 'Present Governing Body'}</span>
           </Link>
           <Link
             to="/governing-body/past"
-            className={`flex items-center gap-2 px-6 py-2.5 rounded-xl text-xs md:text-sm font-mono font-bold tracking-wider transition-all ${
+            className={`flex items-center gap-2 px-6 py-2.5 rounded-full text-xs md:text-sm font-mono font-bold tracking-wider transition-all ${
               activeTab === 'past'
-                ? 'bg-[#1C3A3A] text-[#FAF7EF] shadow-md'
-                : 'text-[#49605C] hover:text-[#1C3A3A] hover:bg-[#DDD8CA]/30'
+                ? 'bg-[#162B28] text-[#FCFBF7] shadow-md'
+                : 'text-[#5D6E6A] hover:text-[#162B28] hover:bg-white/70'
             }`}
           >
-            <History className="w-4 h-4 text-[#BE9A5B]" />
+            <History className="w-4 h-4 text-[#F0B941]" />
             <span>{isHindi ? 'पूर्व / संस्थापक सदस्य' : 'Past & Founding Leadership'}</span>
           </Link>
         </div>
@@ -280,21 +280,21 @@ export const GoverningBody = () => {
       {/* TAB CONTENT: PRESENT GOVERNING BODY */}
       {activeTab === 'present' && (
         <div className="space-y-8">
-          <div className="bg-[#E2F1F8] border border-[#D2E8F0] rounded-2xl p-6 md:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+          <div className="bg-[#F5F2EA] border border-[#EAE5D8] rounded-2xl p-6 md:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
             <div className="space-y-1">
-              <span className="text-xs font-mono font-bold text-[#2B5B97] uppercase tracking-wider">
+              <span className="text-xs font-mono font-bold text-[#C98A18] uppercase tracking-wider">
                 {isHindi ? 'कार्यकारिणी विवरण' : 'Executive Overview'}
               </span>
-              <h3 className="text-xl md:text-2xl font-serif font-bold text-[#1C2326]">
+              <h3 className="text-xl md:text-2xl font-serif font-bold text-[#162B28]">
                 {isHindi ? 'वर्तमान प्रबंधकारिणी समिति (20 सदस्य)' : 'Present Governing Body (20 Members)'}
               </h3>
-              <p className="text-xs md:text-sm text-[#394D52]">
+              <p className="text-xs md:text-sm text-[#2F3D3A]">
                 {isHindi
                   ? 'सोसायटी पंजीकरण अधिनियम, 1860 की धारा 2 के तहत प्रबंधकारिणी समिति के सभी अधिकृत पदाधिकारी एवं सदस्य।'
                   : 'Official Office Bearers and Executive Members entrusted with organizational administration as filed with the Registrar of Societies, NCT of Delhi.'}
               </p>
             </div>
-            <div className="shrink-0 px-4 py-2 bg-white rounded-xl border border-[#D2E8F0] text-xs font-mono font-semibold text-[#1C3A3A] shadow-xs">
+            <div className="shrink-0 px-4 py-2 bg-white rounded-full border border-[#EAE5D8] text-xs font-mono font-semibold text-[#1B4D3E] shadow-xs">
               {isHindi ? 'कार्यकाल: 2 वर्ष' : 'Term: 2 Years (Renewable)'}
             </div>
           </div>
@@ -303,38 +303,38 @@ export const GoverningBody = () => {
             {presentMembers.map((member, idx) => (
               <div
                 key={idx}
-                className="bg-white border border-[#DDD8CA] hover:border-[#126A73] transition-all duration-300 rounded-2xl p-6 shadow-xs hover:shadow-md flex flex-col justify-between space-y-4 group"
+                className="bg-white border border-[#EAE5D8] hover:border-[#D8C28B] transition-all duration-300 rounded-2xl p-6 shadow-xs hover:shadow-md flex flex-col justify-between space-y-4 group"
               >
                 <div className="space-y-3">
                   <div className="flex items-center justify-between gap-2">
-                    <span className="text-[10px] font-mono font-bold px-2.5 py-1 rounded-full bg-[#FAF7EF] border border-[#DDD8CA] text-[#126A73]">
+                    <span className="text-[10px] font-mono font-bold px-2.5 py-1 rounded-full bg-[#F5F2EA] border border-[#EAE5D8] text-[#1B4D3E]">
                       #{idx + 1 < 10 ? `0${idx + 1}` : idx + 1}
                     </span>
-                    <span className="text-[11px] font-mono font-semibold text-[#BE9A5B] uppercase tracking-wide">
+                    <span className="text-[11px] font-mono font-semibold text-[#C98A18] uppercase tracking-wide">
                       {isHindi ? member.positionHi : member.position}
                     </span>
                   </div>
 
                   <div>
-                    <h4 className="text-lg font-serif font-bold text-[#1C2326] group-hover:text-[#2B5B97] transition-colors">
+                    <h4 className="text-lg font-serif font-bold text-[#162B28] group-hover:text-[#1B4D3E] transition-colors">
                       {isHindi ? member.nameHi : member.name}
                     </h4>
-                    <p className="text-xs text-[#66706D] mt-1.5 flex items-center gap-1.5">
-                      <Briefcase className="w-3.5 h-3.5 text-[#126A73] shrink-0" />
+                    <p className="text-xs text-[#5D6E6A] mt-1.5 flex items-center gap-1.5">
+                      <Briefcase className="w-3.5 h-3.5 text-[#1B4D3E] shrink-0" />
                       <span>{isHindi ? member.occupationHi : member.occupation}</span>
                     </p>
                   </div>
                 </div>
 
-                <div className="pt-3 border-t border-[#DDD8CA]/30 flex items-center justify-between text-xs font-mono">
+                <div className="pt-3 border-t border-[#EAE5D8] flex items-center justify-between text-xs font-mono">
                   <a
                     href={`tel:${member.phone.replace(/\s+/g, '')}`}
-                    className="inline-flex items-center gap-1.5 text-[#2B5B97] hover:underline font-semibold"
+                    className="inline-flex items-center gap-1.5 text-[#1B4D3E] hover:text-[#C98A18] hover:underline font-semibold"
                   >
                     <Phone className="w-3.5 h-3.5" />
                     <span>{member.phone}</span>
                   </a>
-                  <span className="text-[10px] px-2 py-0.5 rounded bg-[#FAF7EF] text-[#66706D] border border-[#DDD8CA]">
+                  <span className="text-[10px] px-2.5 py-0.5 rounded-full bg-[#F5F2EA] text-[#5D6E6A] border border-[#EAE5D8]">
                     {member.badge}
                   </span>
                 </div>
@@ -347,33 +347,33 @@ export const GoverningBody = () => {
       {/* TAB CONTENT: PAST & FOUNDING LEADERSHIP */}
       {activeTab === 'past' && (
         <div className="space-y-8">
-          <div className="bg-[#FAF7EF] border border-[#D2E8F0] rounded-2xl p-6 md:p-8 space-y-2">
-            <span className="text-xs font-mono font-bold text-[#BE9A5B] uppercase tracking-wider">
+          <div className="bg-[#F5F2EA] border border-[#EAE5D8] rounded-2xl p-6 md:p-8 space-y-2">
+            <span className="text-xs font-mono font-bold text-[#C98A18] uppercase tracking-wider">
               {isHindi ? 'संस्थापक एवं ऐतिहासिक रिकॉर्ड' : 'Historical & Founding Archive'}
             </span>
-            <h3 className="text-xl md:text-2xl font-serif font-bold text-[#1C2326]">
+            <h3 className="text-xl md:text-2xl font-serif font-bold text-[#162B28]">
               {isHindi ? 'संस्थापक हस्ताक्षरकर्ता एवं पूर्व नेतृत्व' : 'Founding Signatories & Historical Leadership'}
             </h3>
-            <p className="text-xs md:text-sm text-[#394D52] leading-relaxed">
+            <p className="text-xs md:text-sm text-[#2F3D3A] leading-relaxed">
               {isHindi
                 ? 'सोसायटी पंजीकरण अधिनियम, 1860 के अंतर्गत समिति की स्थापना एवं पंजीकरण कराने वाले मूल सदस्य जिन्होंने संगठन की नींव रखी।'
                 : 'The foundational members and signatories who came together under the Societies Registration Act, 1860 to establish the Jaunsar Bawar Tribal Welfare Society, Delhi.'}
             </p>
           </div>
 
-          <div className="bg-white border border-[#DDD8CA] rounded-2xl overflow-hidden shadow-xs">
-            <div className="px-6 py-4 bg-[#FAF7EF] border-b border-[#DDD8CA] flex items-center justify-between">
-              <h4 className="text-sm font-mono font-bold text-[#1C2326] uppercase tracking-wider">
+          <div className="bg-white border border-[#EAE5D8] rounded-2xl overflow-hidden shadow-xs">
+            <div className="px-6 py-4 bg-[#F5F2EA] border-b border-[#EAE5D8] flex items-center justify-between">
+              <h4 className="text-sm font-mono font-bold text-[#162B28] uppercase tracking-wider">
                 {isHindi ? 'संस्थापक सदस्यों की सूची' : 'List of Founding Signatories (MoA Schedule)'}
               </h4>
-              <span className="text-xs font-mono text-[#66706D]">
+              <span className="text-xs font-mono text-[#5D6E6A]">
                 {isHindi ? 'कुल सदस्य: 102+' : 'Total Registered: 102+ Members'}
               </span>
             </div>
 
             <div className="overflow-x-auto">
               <table className="w-full text-left text-xs">
-                <thead className="bg-[#FAF7EF]/60 text-[#49605C] font-mono uppercase tracking-wider border-b border-[#DDD8CA]">
+                <thead className="bg-[#FCFBF7] text-[#5D6E6A] font-mono uppercase tracking-wider border-b border-[#EAE5D8]">
                   <tr>
                     <th className="px-6 py-3.5 w-16">#</th>
                     <th className="px-6 py-3.5">{isHindi ? 'नाम' : 'Name'}</th>
@@ -381,13 +381,13 @@ export const GoverningBody = () => {
                     <th className="px-6 py-3.5 text-right">{isHindi ? 'स्थिति' : 'Status'}</th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-[#DDD8CA]/60 font-sans">
+                <tbody className="divide-y divide-[#EAE5D8] font-sans">
                   {foundingMembers.map((member) => (
-                    <tr key={member.sNo} className="hover:bg-[#FAF7EF]/40 transition-colors">
-                      <td className="px-6 py-3.5 font-mono text-[#89A49C]">{member.sNo}</td>
-                      <td className="px-6 py-3.5 font-serif font-bold text-[#1C2326]">{member.name}</td>
-                      <td className="px-6 py-3.5 font-mono text-[#126A73]">{member.occupation}</td>
-                      <td className="px-6 py-3.5 text-right font-mono text-[10px] text-[#BE9A5B] font-bold">
+                    <tr key={member.sNo} className="hover:bg-[#FCF9F0] transition-colors">
+                      <td className="px-6 py-3.5 font-mono text-[#5D6E6A]">{member.sNo}</td>
+                      <td className="px-6 py-3.5 font-serif font-bold text-[#162B28]">{member.name}</td>
+                      <td className="px-6 py-3.5 font-mono text-[#1B4D3E]">{member.occupation}</td>
+                      <td className="px-6 py-3.5 text-right font-mono text-[10px] text-[#C98A18] font-bold">
                         {isHindi ? 'हस्ताक्षरित' : 'Signed & Registered'}
                       </td>
                     </tr>
@@ -396,7 +396,7 @@ export const GoverningBody = () => {
               </table>
             </div>
 
-            <div className="px-6 py-4 bg-[#FAF7EF]/40 border-t border-[#DDD8CA] text-center text-xs text-[#66706D]">
+            <div className="px-6 py-4 bg-[#F5F2EA]/70 border-t border-[#EAE5D8] text-center text-xs text-[#5D6E6A]">
               {isHindi
                 ? 'समिति के मूल ज्ञापन के अनुसार कुल 102 संस्थापक सदस्यों के हस्ताक्षर विधिवत पंजीकृत हैं।'
                 : 'As per the Memorandum of Association, all 102 foundational signatories are recorded in the official registry.'}

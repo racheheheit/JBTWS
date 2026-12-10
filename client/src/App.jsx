@@ -23,7 +23,7 @@ export function App() {
   return (
     <LanguageProvider>
       <Router>
-        <div className="min-h-screen flex flex-col bg-[#FDFBF7] text-slate-900 selection:bg-amber-400 selection:text-slate-950">
+        <div className="min-h-screen flex flex-col bg-[#FCFBF7] text-[#1A2A27] selection:bg-[#F0B941] selection:text-[#162B28]">
           <Navbar />
           <main className="flex-grow">
             <Routes>

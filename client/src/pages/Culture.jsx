@@ -43,13 +43,13 @@ export const Culture = () => {
       {/* Featured Folk Dance Showcase */}
       <div className="space-y-6">
         <div className="text-center max-w-2xl mx-auto">
-          <span className="px-3.5 py-1 text-xs font-bold uppercase tracking-widest text-[#8C2635] bg-[#F7F3E8] border border-[#DDD8CA] rounded-full">
+          <span className="px-3.5 py-1 text-xs font-bold uppercase tracking-widest text-[#C98A18] bg-[#F5F2EA] border border-[#EAE5D8] rounded-full">
             {isHindi ? 'सांस्कृतिक कार्यक्रम' : 'Cultural Events'}
           </span>
-          <h2 className={`h2-title text-[#173F3A] mt-4 ${isHindi ? 'font-display-hi' : 'font-display-en'}`}>
+          <h2 className={`h2-title text-[#162B28] mt-4 ${isHindi ? 'font-display-hi' : 'font-display-en'}`}>
             {isHindi ? 'जौनसारी लोक नृत्य परंपरा' : 'Jaunsari Folk Dance Heritage'}
           </h2>
-          <p className="text-sm text-[#66706D] leading-relaxed mt-2">
+          <p className="text-sm text-[#5D6E6A] leading-relaxed mt-2">
             {isHindi
               ? 'हारुल और पारंपरिक लोक नृत्य जौनसार-बावर की सांस्कृतिक पहचान के अभिन्न अंग हैं।'
               : 'Harul and traditional folk performances are the soul of Jaunsar-Bawar\'s living cultural identity.'}
@@ -69,22 +69,22 @@ export const Culture = () => {
                 descriptionHindi: dance.descHi,
                 location: "Jaunsar-Bawar Cultural Festival"
               })}
-              className="group relative cursor-pointer overflow-hidden rounded-2xl border border-[#DDD8CA] shadow-lg hover:shadow-2xl transition-all duration-300 aspect-[4/3] bg-black/10"
+              className="group relative cursor-pointer overflow-hidden rounded-2xl border border-[#EAE5D8] shadow-md hover:shadow-2xl transition-all duration-300 aspect-[4/3] bg-[#162B28]"
             >
               <img
                 src={dance.image}
                 alt={dance.titleEn}
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#173F3A]/90 via-[#173F3A]/20 to-transparent flex items-end p-5">
+              <div className="absolute inset-0 bg-gradient-to-t from-[#10201E]/90 via-[#10201E]/25 to-transparent flex items-end p-5">
                 <div className="space-y-1">
-                  <div className="text-[10px] font-mono uppercase tracking-widest text-[#D5A33A] bg-[#173F3A]/70 px-2.5 py-0.5 rounded-md border border-[#D5A33A]/30 w-fit">
+                  <div className="text-[10px] font-mono uppercase tracking-widest text-[#F0B941] bg-[#162B28]/80 px-2.5 py-0.5 rounded-md border border-[#F0B941]/30 w-fit">
                     {dance.tag}
                   </div>
-                  <h3 className={`text-sm font-semibold text-[#F7F3E8] leading-snug ${isHindi ? 'font-display-hi' : 'font-display-en'}`}>
+                  <h3 className={`text-sm font-semibold text-[#FCFBF7] leading-snug ${isHindi ? 'font-display-hi' : 'font-display-en'}`}>
                     {isHindi ? dance.titleHi : dance.titleEn}
                   </h3>
-                  <p className="text-xs text-[#DDD8CA] leading-relaxed line-clamp-2">
+                  <p className="text-xs text-[#DCE7E4] leading-relaxed line-clamp-2">
                     {isHindi ? dance.descHi : dance.descEn}
                   </p>
                 </div>
@@ -99,7 +99,7 @@ export const Culture = () => {
         {siteContent.culturalCategories.map((cat, idx) => (
           <div
             key={cat.id || idx}
-            className="bg-white border border-[#DDD8CA] rounded-2xl overflow-hidden card-editorial flex flex-col justify-between"
+            className="bg-white border border-[#EAE5D8] rounded-2xl overflow-hidden card-editorial flex flex-col justify-between"
           >
             <div>
               <ImagePlaceholder
@@ -122,15 +122,15 @@ export const Culture = () => {
 
               <div className="p-6 space-y-3">
                 <div className="flex items-center gap-3">
-                  <span className="text-xl font-display-en font-bold text-[#8C2635]">
+                  <span className="text-xl font-display-en font-bold text-[#C98A18]">
                     0{idx + 1}
                   </span>
-                  <h3 className={`h3-title text-[#173F3A] ${isHindi ? 'font-display-hi' : 'font-display-en'}`}>
+                  <h3 className={`h3-title text-[#162B28] ${isHindi ? 'font-display-hi' : 'font-display-en'}`}>
                     {isHindi ? cat.titleHi : cat.titleEn}
                   </h3>
                 </div>
 
-                <p className="text-xs text-[#66706D] leading-relaxed">
+                <p className="text-xs text-[#5D6E6A] leading-relaxed">
                   {isHindi ? cat.descHi : cat.descEn}
                 </p>
               </div>
@@ -147,9 +147,9 @@ export const Culture = () => {
                   descriptionHindi: cat.descHi,
                   location: "Jaunsar-Bawar Region, Uttarakhand"
                 })}
-                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#126A73] hover:text-[#173F3A]"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1B4D3E] hover:text-[#C98A18]"
               >
-                <Eye className="w-3.5 h-3.5 text-[#D5A33A]" />
+                <Eye className="w-3.5 h-3.5 text-[#F0B941]" />
                 <span>{isHindi ? 'विवरण एवं फोटो संग्रह देखें' : 'View Section Archive'}</span>
               </button>
             </div>

@@ -23,28 +23,28 @@ export const SectionHeading = ({
   return (
     <div className={`flex flex-col ${alignmentClasses[align]} mb-12 ${className}`}>
       {(badge || badgeHindi) && (
-        <span className={`inline-flex items-center gap-2 px-3.5 py-1 mb-3 text-[12px] font-medium tracking-widest uppercase rounded-full ${
+        <span className={`inline-flex items-center gap-2 px-3.5 py-1 mb-3 text-[11px] font-mono font-bold tracking-widest uppercase rounded-full ${
           light
-            ? 'text-[#D5A33A] bg-[#173F3A]/80 border border-[#D5A33A]/30'
-            : 'text-[#8C2635] bg-[#8C2635]/8 border border-[#8C2635]/20'
+            ? 'text-[#F0B941] bg-[#162B28]/80 border border-[#F0B941]/30'
+            : 'text-[#C98A18] bg-[#F0B941]/12 border border-[#F0B941]/35'
         }`}>
-          <span className="w-1.5 h-1.5 rounded-full bg-[#8C2635]" />
+          <span className="w-1.5 h-1.5 rounded-full bg-[#F0B941]" />
           {isHindi ? badgeHindi || badge : badge}
         </span>
       )}
 
       <h2 className={`h2-title ${
         isHindi ? 'font-display-hi' : 'font-display-en'
-      } ${light ? 'text-[#F7F3E8]' : 'text-[#173F3A]'}`}>
+      } ${light ? 'text-[#FCFBF7]' : 'text-[#162B28]'}`}>
         {isHindi ? titleHindi || title : title}
       </h2>
 
       {/* Muted Saffron Himalayan Divider */}
-      <div className="w-12 h-0.5 bg-[#D5A33A] my-4 rounded-full" />
+      <div className="w-12 h-0.5 bg-[#F0B941] my-4 rounded-full" />
 
       {(subtitle || subtitleHindi) && (
         <p className={`text-base md:text-lg max-w-2xl font-normal leading-relaxed ${
-          light ? 'text-[#DDD8CA]' : 'text-[#66706D]'
+          light ? 'text-[#DCE7E4]' : 'text-[#5D6E6A]'
         }`}>
           {isHindi ? subtitleHindi || subtitle : subtitle}
         </p>

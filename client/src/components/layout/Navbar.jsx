@@ -97,24 +97,24 @@ export const Navbar = () => {
       ref={navRef}
       className={`w-full sticky top-0 z-50 transition-all duration-300 ${
         scrolled
-          ? 'bg-[#1C3A3A]/97 backdrop-blur-md border-b border-[#2A5252]/50 shadow-lg py-2'
-          : 'bg-[#1C3A3A] border-b border-[#2A5252]/40 py-3'
+          ? 'bg-[#162B28]/95 backdrop-blur-md border-b border-[#274641]/80 shadow-lg py-2'
+          : 'bg-[#162B28] border-b border-[#274641]/60 py-2.5'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
 
         {/* ── Left: Logo + Brand ── */}
-        <Link to="/" className="flex items-center gap-3 group shrink-0">
+        <Link to="/" className="flex items-center gap-2.5 group shrink-0">
           <img
             src="/assets/jbtws_logo.png"
             alt="JBTWS Logo"
-            className="w-10 h-10 sm:w-12 sm:h-12 object-contain rounded-full"
+            className="w-9 h-9 sm:w-10 sm:h-10 object-contain rounded-full ring-1 ring-[#F0B941]/30"
           />
           <div className="flex flex-col leading-tight">
-            <span className="text-base sm:text-lg font-serif font-bold text-white tracking-tight group-hover:text-[#BE9A5B] transition-colors">
+            <span className="text-sm sm:text-base font-serif font-bold text-white tracking-wide group-hover:text-[#F0B941] transition-colors">
               {isHindi ? 'जेबीटीडब्ल्यूएस दिल्ली' : 'JBTWS DELHI'}
             </span>
-            <span className="text-[10px] font-sans text-[#89A49C] tracking-wide">
+            <span className="text-[10px] font-sans text-[#A6BEB8] tracking-wide">
               {isHindi ? 'जौनसार बावर जनजातीय कल्याण समिति' : 'Jaunsar Bawar Tribal Welfare Society'}
             </span>
           </div>
@@ -139,8 +139,8 @@ export const Navbar = () => {
                       onClick={() => setActiveDropdown(prev => prev === item.id ? null : item.id)}
                       className={`inline-flex items-center gap-1 text-[11px] xl:text-xs font-bold font-mono tracking-widest transition-colors py-1 relative ${
                         isChildActive || isOpen
-                          ? 'text-[#BE9A5B] after:content-[""] after:absolute after:bottom-0 after:left-0 after:w-full after:h-[2px] after:bg-[#BE9A5B]'
-                          : 'text-[#D2E8F0]/75 hover:text-white'
+                          ? 'text-[#F0B941] after:content-[""] after:absolute after:bottom-0 after:left-0 after:w-full after:h-[2px] after:bg-[#F0B941]'
+                          : 'text-[#E3ECEA]/85 hover:text-white'
                       }`}
                       aria-haspopup="true"
                       aria-expanded={isOpen}
@@ -148,7 +148,7 @@ export const Navbar = () => {
                       <span>{isHindi ? item.labelHi : item.labelEn}</span>
                       <ChevronDown
                         className={`w-3 h-3 transition-transform duration-200 ${
-                          isOpen ? 'rotate-180 text-[#BE9A5B]' : 'text-[#89A49C]'
+                          isOpen ? 'rotate-180 text-[#F0B941]' : 'text-[#A6BEB8]'
                         }`}
                       />
                     </button>
@@ -156,7 +156,7 @@ export const Navbar = () => {
                     {/* Dropdown Menu */}
                     {isOpen && (
                       <div className="absolute top-full left-0 pt-2 z-50">
-                        <div className="w-56 bg-[#173333] border border-[#2A5252] rounded-xl shadow-2xl py-2 backdrop-blur-md">
+                        <div className="w-56 bg-[#132522] border border-[#274641] rounded-xl shadow-2xl py-2 backdrop-blur-md">
                           {item.children.map((sub) => {
                             const isSubActive = location.pathname === sub.path;
                             return (
@@ -166,12 +166,12 @@ export const Navbar = () => {
                                 onClick={() => setActiveDropdown(null)}
                                 className={`flex items-center justify-between px-4 py-2.5 text-xs font-mono font-bold tracking-wider transition-colors ${
                                   isSubActive
-                                    ? 'text-[#BE9A5B] bg-[#2A5252]/60'
-                                    : 'text-[#D2E8F0]/85 hover:text-white hover:bg-[#2A5252]/40'
+                                    ? 'text-[#F0B941] bg-[#213F3A]'
+                                    : 'text-[#E3ECEA]/90 hover:text-white hover:bg-[#1E3934]'
                                 }`}
                               >
                                 <span>{isHindi ? sub.labelHi : sub.labelEn}</span>
-                                <ChevronRight className="w-3.5 h-3.5 text-[#89A49C] opacity-70" />
+                                <ChevronRight className="w-3.5 h-3.5 text-[#A6BEB8] opacity-70" />
                               </Link>
                             );
                           })}
@@ -189,8 +189,8 @@ export const Navbar = () => {
                   to={item.path}
                   className={`text-[11px] xl:text-xs font-bold font-mono tracking-widest transition-colors py-1 relative ${
                     isActive
-                      ? 'text-[#BE9A5B] after:content-[""] after:absolute after:bottom-0 after:left-0 after:w-full after:h-[2px] after:bg-[#BE9A5B]'
-                      : 'text-[#D2E8F0]/75 hover:text-white'
+                      ? 'text-[#F0B941] after:content-[""] after:absolute after:bottom-0 after:left-0 after:w-full after:h-[2px] after:bg-[#F0B941]'
+                      : 'text-[#E3ECEA]/85 hover:text-white'
                   }`}
                 >
                   {isHindi ? item.labelHi : item.labelEn}
@@ -199,26 +199,26 @@ export const Navbar = () => {
             })}
           </nav>
 
-          <div className="h-4 w-px bg-[#89A49C]/30" />
+          <div className="h-4 w-px bg-[#A6BEB8]/25" />
 
           {/* Language Toggle */}
           <button
             onClick={toggleLanguage}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-bold font-mono text-white bg-[#2A5252]/60 hover:bg-[#2A5252] border border-[#89A49C]/25 transition-all"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold font-mono text-white bg-[#213F3A]/80 hover:bg-[#2A4E48] border border-[#A6BEB8]/25 transition-all"
             title="Toggle Language"
           >
-            <Globe className="w-3.5 h-3.5 text-[#BE9A5B]" />
+            <Globe className="w-3.5 h-3.5 text-[#F0B941]" />
             <span className="text-white">EN</span>
-            <span className="text-[#89A49C]">|</span>
-            <span className="text-[#89A49C]">हिंदी</span>
+            <span className="text-[#A6BEB8]">|</span>
+            <span className="text-[#A6BEB8]">हिंदी</span>
           </button>
 
-          <div className="h-4 w-px bg-[#89A49C]/30" />
+          <div className="h-4 w-px bg-[#A6BEB8]/25" />
 
           {/* Login Button */}
           <button
             onClick={() => {/* login logic coming soon */}}
-            className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-md text-xs font-bold font-mono tracking-wider text-[#1C3A3A] bg-[#BE9A5B] hover:bg-[#d4ae6d] transition-all shadow-sm"
+            className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs font-bold font-mono tracking-wider text-[#162B28] bg-[#F0B941] hover:bg-[#F7C85C] transition-all shadow-sm"
             title="Login (coming soon)"
           >
             <LogIn className="w-3.5 h-3.5" />
@@ -230,13 +230,13 @@ export const Navbar = () => {
         <div className="flex items-center gap-2 lg:hidden">
           <button
             onClick={toggleLanguage}
-            className="px-2.5 py-1 text-[11px] font-bold font-mono text-white bg-[#2A5252] rounded-md border border-[#89A49C]/25"
+            className="px-2.5 py-1 text-[11px] font-bold font-mono text-white bg-[#213F3A] rounded-full border border-[#A6BEB8]/25"
           >
             {isHindi ? 'EN' : 'हिंदी'}
           </button>
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="p-2 text-white hover:text-[#BE9A5B] border border-[#2A5252] rounded-lg bg-[#2A5252]/50 transition-colors"
+            className="p-2 text-white hover:text-[#F0B941] border border-[#274641] rounded-lg bg-[#213F3A]/60 transition-colors"
             aria-label="Toggle Navigation Menu"
           >
             {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
@@ -246,7 +246,7 @@ export const Navbar = () => {
 
       {/* ── Mobile Drawer ── */}
       {mobileMenuOpen && (
-        <div className="lg:hidden bg-[#1C3A3A] border-t border-[#2A5252]/40 px-4 py-4 space-y-1 shadow-xl max-h-[calc(100vh-80px)] overflow-y-auto">
+        <div className="lg:hidden bg-[#162B28] border-t border-[#274641]/60 px-4 py-4 space-y-1 shadow-xl max-h-[calc(100vh-80px)] overflow-y-auto">
           {navItems.map((item) => {
             if (item.type === 'dropdown') {
               const isExpanded = mobileExpanded[item.id];
@@ -258,20 +258,20 @@ export const Navbar = () => {
                     onClick={() => toggleMobileExpanded(item.id)}
                     className={`w-full flex items-center justify-between px-4 py-3 text-xs font-bold font-mono tracking-wider rounded-lg transition-colors ${
                       isChildActive
-                        ? 'text-[#BE9A5B] bg-[#2A5252]/50'
-                        : 'text-[#D2E8F0]/75 hover:bg-[#2A5252]/30 hover:text-white'
+                        ? 'text-[#F0B941] bg-[#213F3A]'
+                        : 'text-[#E3ECEA]/85 hover:bg-[#213F3A]/50 hover:text-white'
                     }`}
                   >
                     <span>{isHindi ? item.labelHi : item.labelEn}</span>
                     <ChevronDown
                       className={`w-4 h-4 transition-transform duration-200 ${
-                        isExpanded ? 'rotate-180 text-[#BE9A5B]' : 'text-[#89A49C]'
+                        isExpanded ? 'rotate-180 text-[#F0B941]' : 'text-[#A6BEB8]'
                       }`}
                     />
                   </button>
 
                   {isExpanded && (
-                    <div className="pl-4 pr-1 py-1 space-y-1 border-l-2 border-[#BE9A5B]/30 ml-4">
+                    <div className="pl-4 pr-1 py-1 space-y-1 border-l-2 border-[#F0B941]/40 ml-4">
                       {item.children.map((sub) => {
                         const isSubActive = location.pathname === sub.path;
                         return (
@@ -281,12 +281,12 @@ export const Navbar = () => {
                             onClick={() => setMobileMenuOpen(false)}
                             className={`flex items-center justify-between px-3 py-2 text-xs font-mono font-bold tracking-wider rounded-md transition-colors ${
                               isSubActive
-                                ? 'text-[#BE9A5B] bg-[#2A5252]/60'
-                                : 'text-[#D2E8F0]/75 hover:bg-[#2A5252]/30 hover:text-white'
+                                ? 'text-[#F0B941] bg-[#213F3A]'
+                                : 'text-[#E3ECEA]/85 hover:bg-[#213F3A]/50 hover:text-white'
                             }`}
                           >
                             <span>{isHindi ? sub.labelHi : sub.labelEn}</span>
-                            <ChevronRight className="w-3.5 h-3.5 text-[#89A49C]" />
+                            <ChevronRight className="w-3.5 h-3.5 text-[#A6BEB8]" />
                           </Link>
                         );
                       })}
@@ -304,21 +304,21 @@ export const Navbar = () => {
                 onClick={() => setMobileMenuOpen(false)}
                 className={`flex items-center justify-between px-4 py-3 text-xs font-bold font-mono tracking-wider rounded-lg transition-colors ${
                   isActive
-                    ? 'text-[#BE9A5B] bg-[#2A5252]/50'
-                    : 'text-[#D2E8F0]/75 hover:bg-[#2A5252]/30 hover:text-white'
+                    ? 'text-[#F0B941] bg-[#213F3A]'
+                    : 'text-[#E3ECEA]/85 hover:bg-[#213F3A]/50 hover:text-white'
                 }`}
               >
                 <span>{isHindi ? item.labelHi : item.labelEn}</span>
-                <ChevronRight className="w-4 h-4 text-[#89A49C]" />
+                <ChevronRight className="w-4 h-4 text-[#A6BEB8]" />
               </Link>
             );
           })}
 
           {/* Login — mobile */}
-          <div className="pt-2 border-t border-[#2A5252]/40">
+          <div className="pt-2 border-t border-[#274641]/60">
             <button
               onClick={() => {/* login logic coming soon */}}
-              className="w-full flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg text-xs font-bold font-mono tracking-wider text-[#1C3A3A] bg-[#BE9A5B] hover:bg-[#d4ae6d] transition-all"
+              className="w-full flex items-center justify-center gap-2 px-4 py-2.5 rounded-full text-xs font-bold font-mono tracking-wider text-[#162B28] bg-[#F0B941] hover:bg-[#F7C85C] transition-all"
             >
               <LogIn className="w-4 h-4" />
               {isHindi ? 'लॉगिन' : 'LOGIN'}

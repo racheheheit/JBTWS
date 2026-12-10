@@ -38,16 +38,16 @@ export const CalendarPage = () => {
       />
 
       {/* Top Banner */}
-      <div className="bg-[#173F3A] text-[#F7F3E8] rounded-2xl p-6 border border-[#DDD8CA]/30 flex flex-col md:flex-row items-center justify-between gap-4">
+      <div className="bg-gradient-to-r from-[#162B28] to-[#1B3F36] text-[#FCFBF7] rounded-2xl p-6 border border-[#2A5349] flex flex-col md:flex-row items-center justify-between gap-4 shadow-md">
         <div className="flex items-center gap-3">
-          <div className="p-3 rounded-xl bg-[#126A73]/40 border border-[#D5A33A]/30 text-[#D5A33A]">
+          <div className="p-3 rounded-xl bg-[#1B4D3E]/60 border border-[#F0B941]/30 text-[#F0B941]">
             <CalendarIcon className="w-6 h-6" />
           </div>
           <div>
-            <h3 className={`text-lg font-bold text-[#D5A33A] ${isHindi ? 'font-display-hi' : 'font-display-en'}`}>
+            <h3 className={`text-lg font-bold text-[#F0B941] ${isHindi ? 'font-display-hi' : 'font-display-en'}`}>
               2023 Official Organizational Calendar PDF
             </h3>
-            <p className="text-xs text-[#DDD8CA]">
+            <p className="text-xs text-[#DCE7E4]">
               {isHindi ? 'मूल कैलेंडर दस्तावेज़ देखें एवं डाउनलोड करें' : 'View or download the original printed calendar document.'}
             </p>
           </div>
@@ -57,7 +57,7 @@ export const CalendarPage = () => {
           href="/documents/2023_Jaunsar_Bawar_Calendar.pdf"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-2 px-5 py-2.5 text-xs font-bold text-white bg-[#126A73] hover:bg-[#126A73]/90 rounded-xl transition-all shrink-0 shadow"
+          className="inline-flex items-center gap-2 px-5 py-2.5 text-xs font-bold text-[#162B28] bg-[#F0B941] hover:bg-[#F7C85C] rounded-full transition-all shrink-0 shadow"
         >
           <FileText className="w-4 h-4" />
           <span>{isHindi ? 'मूल PDF दस्तावेज़ खोलें' : 'View Full Calendar PDF'}</span>
@@ -72,12 +72,12 @@ export const CalendarPage = () => {
             onClick={() => setActiveMonthIndex(idx)}
             className={`p-3 rounded-xl border text-center transition-all ${
               activeMonthIndex === idx
-                ? 'bg-[#173F3A] text-[#D5A33A] border-[#D5A33A]/50 shadow font-bold'
-                : 'bg-white text-[#202625] border-[#DDD8CA] hover:bg-[#F7F3E8]'
+                ? 'bg-[#162B28] text-[#F0B941] border-[#F0B941]/50 shadow font-bold'
+                : 'bg-white text-[#1A2A27] border-[#EAE5D8] hover:bg-[#F5F2EA]'
             }`}
           >
             <span className="text-xs block mb-0.5">{m.monthName || m.month}</span>
-            <span className="text-[11px] text-[#66706D] block line-clamp-1">
+            <span className={`text-[11px] block line-clamp-1 ${activeMonthIndex === idx ? 'text-[#DCE7E4]' : 'text-[#5D6E6A]'}`}>
               {isHindi ? m.monthNameHindi || m.titleHi : m.titleEn}
             </span>
           </button>
@@ -85,19 +85,19 @@ export const CalendarPage = () => {
       </div>
 
       {/* Active Month Feature Showcase */}
-      <div className="bg-white border border-[#DDD8CA] rounded-3xl p-8 md:p-12 shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <div className="bg-white border border-[#EAE5D8] rounded-3xl p-8 md:p-12 shadow-xs grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
         <div className="lg:col-span-7 space-y-4">
           <div className="flex items-center gap-2">
-            <span className="px-3.5 py-1 text-xs font-bold uppercase tracking-widest text-[#126A73] bg-[#F7F3E8] border border-[#DDD8CA] rounded-full">
+            <span className="px-3.5 py-1 text-xs font-bold uppercase tracking-widest text-[#1B4D3E] bg-[#F5F2EA] border border-[#EAE5D8] rounded-full">
               {currentMonth.monthName || currentMonth.month}
             </span>
           </div>
 
-          <h2 className={`h2-title text-[#173F3A] ${isHindi ? 'font-display-hi' : 'font-display-en'}`}>
+          <h2 className={`h2-title text-[#162B28] ${isHindi ? 'font-display-hi' : 'font-display-en'}`}>
             {isHindi ? currentMonth.themeHindi || currentMonth.titleHi : currentMonth.theme || currentMonth.titleEn}
           </h2>
 
-          <p className="text-[#202625] text-base leading-relaxed">
+          <p className="text-[#2F3D3A] text-base leading-relaxed">
             {isHindi ? currentMonth.descriptionHindi || currentMonth.titleHi : currentMonth.description || currentMonth.titleEn}
           </p>
 
@@ -105,17 +105,17 @@ export const CalendarPage = () => {
             <button
               disabled={activeMonthIndex === 0}
               onClick={() => setActiveMonthIndex(prev => Math.max(0, prev - 1))}
-              className="p-2 text-[#202625] hover:text-[#126A73] bg-[#F7F3E8] border border-[#DDD8CA] disabled:opacity-40 rounded-lg"
+              className="p-2 text-[#1A2A27] hover:text-[#1B4D3E] bg-[#F5F2EA] border border-[#EAE5D8] disabled:opacity-40 rounded-full"
             >
               <ChevronLeft className="w-5 h-5" />
             </button>
-            <span className="text-xs font-mono font-semibold text-[#66706D]">
+            <span className="text-xs font-mono font-semibold text-[#5D6E6A]">
               Month {activeMonthIndex + 1} of {months.length}
             </span>
             <button
               disabled={activeMonthIndex === months.length - 1}
               onClick={() => setActiveMonthIndex(prev => Math.min(months.length - 1, prev + 1))}
-              className="p-2 text-[#202625] hover:text-[#126A73] bg-[#F7F3E8] border border-[#DDD8CA] disabled:opacity-40 rounded-lg"
+              className="p-2 text-[#1A2A27] hover:text-[#1B4D3E] bg-[#F5F2EA] border border-[#EAE5D8] disabled:opacity-40 rounded-full"
             >
               <ChevronRight className="w-5 h-5" />
             </button>
