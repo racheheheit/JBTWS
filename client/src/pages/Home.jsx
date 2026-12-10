@@ -205,28 +205,12 @@ export const Home = () => {
             <span className="w-5 h-0.5 bg-[#F0B941] rounded-full" />
           </div>
 
-          {/* Smaller, refined Title — "JBTWS DELHI" */}
-          <h1 className="text-xl sm:text-2xl md:text-3xl font-serif font-bold tracking-wide text-[#162B28] leading-tight mb-1 select-none">
-            {isHindi ? siteContent.org.titleHi : siteContent.org.titleEn}
-          </h1>
-
-          {/* Emerald-pine italic subtitle */}
-          <p className="text-[11px] sm:text-xs md:text-sm font-serif italic font-semibold text-[#1B4D3E] mb-1.5">
-            {isHindi ? siteContent.org.nameHi : siteContent.org.nameEn}
-          </p>
-
-          {/* Compact two-line tagline */}
-          <p className="text-sm sm:text-base md:text-lg font-serif font-medium text-[#2D3B38] tracking-tight leading-snug max-w-xl mx-auto mb-1">
-            {isHindi
-              ? 'परंपरा का संरक्षण। समुदाय का सशक्तिकरण।'
-              : 'Preserving Heritage. Empowering Communities.'}
-          </p>
         </div>
 
         {/* Hero artwork — full-width panoramic heritage illustration */}
         <div className="w-full relative z-0 mt-2">
           <img
-            src="/assets/hero_art.jpg"
+            src="/assets/heronew.png"
             alt="Jaunsar-Bawar Heritage Architecture Scene"
             className="w-full aspect-2/1 sm:aspect-[2.4/1] object-cover object-[center_52%] block"
           />
