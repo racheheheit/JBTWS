@@ -192,17 +192,17 @@ export const Home = () => {
       {/* 1. HERO SECTION (Compact, bright & refined)        */}
       {/* ================================================== */}
       <section
-        id="hero"
-        className="relative w-full bg-gradient-to-b from-[#FFFFFF] via-[#FCF8EE] to-[#F4EFE1] overflow-hidden pt-4 sm:pt-5 pb-0 border-b border-[#EAE3D2]"
+        id="heronew"
+        className="relative w-full bg-linear-to-b from-[#FFFFFF] via-[#FCF8EE] to-[#F4EFE1] overflow-hidden pt-4 sm:pt-5 pb-0 border-b border-[#EAE3D2]"
       >
         <div className="max-w-3xl mx-auto px-4 sm:px-6 relative z-10 text-center flex flex-col items-center">
           {/* Eyebrow */}
           <div className="inline-flex items-center gap-2 mb-1.5">
-            <span className="w-5 h-[2px] bg-[#F0B941] rounded-full" />
+            <span className="w-5 h-0.5 bg-[#F0B941] rounded-full" />
             <span className="text-[10px] sm:text-[11px] font-mono font-bold tracking-[0.2em] uppercase text-[#C98A18]">
               {isHindi ? 'जौनसार बावर • दिल्ली' : 'JAUNSAR BAWAR • DELHI'}
             </span>
-            <span className="w-5 h-[2px] bg-[#F0B941] rounded-full" />
+            <span className="w-5 h-0.5 bg-[#F0B941] rounded-full" />
           </div>
 
           {/* Smaller, refined Title — "JBTWS DELHI" */}
@@ -228,7 +228,7 @@ export const Home = () => {
           <img
             src="/assets/hero_art.jpg"
             alt="Jaunsar-Bawar Heritage Architecture Scene"
-            className="w-full aspect-[2/1] sm:aspect-[2.4/1] object-cover object-[center_52%] block"
+            className="w-full aspect-2/1 sm:aspect-[2.4/1] object-cover object-[center_52%] block"
           />
         </div>
       </section>
@@ -268,7 +268,7 @@ export const Home = () => {
               )}
 
               {/* Caption bar */}
-              <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-[#11211E]/85 via-[#11211E]/35 to-transparent px-5 sm:px-6 py-4">
+              <div className="absolute bottom-0 left-0 right-0 bg-linear-to-t from-[#11211E]/85 via-[#11211E]/35 to-transparent px-5 sm:px-6 py-4">
                 <div className="flex items-center gap-2">
                   <span className="w-2 h-2 rounded-full bg-[#F0B941] shrink-0" />
                   <p className="text-white text-sm sm:text-base md:text-lg font-serif font-medium drop-shadow-xs">
@@ -354,7 +354,7 @@ export const Home = () => {
             <div className="lg:col-span-7 bg-white border border-[#EAE5D8] rounded-3xl p-7 sm:p-10 shadow-xs flex flex-col justify-between space-y-6">
               <div className="space-y-4">
                 <div className="inline-flex items-center gap-2.5">
-                  <span className="w-7 h-[2px] bg-[#F0B941] rounded-full" />
+                  <span className="w-7 h-0.5 bg-[#F0B941] rounded-full" />
                   <span className="text-xs font-mono font-bold tracking-widest text-[#C98A18] uppercase">
                     {isHindi ? 'समिति का परिचय' : 'ABOUT OUR SAMITI'}
                   </span>
@@ -424,11 +424,11 @@ export const Home = () => {
         <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <div className="text-center space-y-2">
             <div className="inline-flex items-center gap-2.5">
-              <span className="w-6 h-[2px] bg-[#F0B941] rounded-full" />
+              <span className="w-6 h-0.5 bg-[#F0B941] rounded-full" />
               <span className="text-xs font-mono font-bold tracking-widest text-[#C98A18] uppercase">
                 {isHindi ? 'संस्कृति एवं सेवा' : 'CULTURE & COMMUNITY'}
               </span>
-              <span className="w-6 h-[2px] bg-[#F0B941] rounded-full" />
+              <span className="w-6 h-0.5 bg-[#F0B941] rounded-full" />
             </div>
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-serif font-semibold text-[#162B28]">
               {isHindi ? 'हमारी विरासत और पहल' : 'Celebrating Our Roots'}
@@ -449,7 +449,7 @@ export const Home = () => {
                     alt={card.titleEn}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#10201E]/90 via-[#10201E]/25 to-transparent flex items-end p-4">
+                  <div className="absolute inset-0 bg-linear-to-t from-[#10201E]/90 via-[#10201E]/25 to-transparent flex items-end p-4">
                     <div className="flex items-center gap-2.5">
                       <div className="w-8 h-8 rounded-lg bg-[#F0B941] text-[#162B28] flex items-center justify-center shrink-0 shadow">
                         <Icon className="w-4 h-4" />
@@ -474,14 +474,14 @@ export const Home = () => {
         {/* 6. EXPLORE GALLERY CALLOUT BANNER                  */}
         {/* ================================================== */}
         <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-[#162B28] via-[#1B4237] to-[#162B28] border border-[#2A5349] px-6 sm:px-10 py-10 text-center shadow-lg">
+          <div className="relative overflow-hidden rounded-3xl bg-linear-to-r from-[#162B28] via-[#1B4237] to-[#162B28] border border-[#2A5349] px-6 sm:px-10 py-10 text-center shadow-lg">
             <div className="max-w-xl mx-auto space-y-3">
               <div className="inline-flex items-center gap-2.5">
-                <span className="w-6 h-[2px] bg-[#F0B941] rounded-full" />
+                <span className="w-6 h-0.5 bg-[#F0B941] rounded-full" />
                 <span className="text-[11px] font-mono font-bold tracking-widest text-[#F0B941] uppercase">
                   {isHindi ? 'फोटो संग्रह' : 'EXPLORE THE BEAUTY'}
                 </span>
-                <span className="w-6 h-[2px] bg-[#F0B941] rounded-full" />
+                <span className="w-6 h-0.5 bg-[#F0B941] rounded-full" />
               </div>
               <h2 className="text-2xl sm:text-3xl font-serif font-semibold text-white">
                 {isHindi ? 'गैलरी देखें' : 'Visual Gallery'}
