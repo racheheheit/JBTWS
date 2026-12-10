@@ -223,21 +223,21 @@ export const Home = () => {
           </p>
         </div>
 
-        {/* Hero artwork — compact transparent illustration */}
-        <div className="w-full relative z-0 mt-1 max-w-3xl mx-auto px-4 flex justify-center">
+        {/* Hero artwork — panoramic heritage illustration */}
+        <div className="w-full relative z-0 mt-2 max-w-4xl mx-auto px-4 pb-3 flex justify-center">
           <img
-            src="/assets/hero_art_transparent.png"
+            src="/assets/hero_art.jpg"
             alt="Jaunsar-Bawar Heritage Architecture Scene"
-            className="w-full max-h-[135px] sm:max-h-[165px] md:max-h-[190px] object-contain block mx-auto -mb-1"
+            className="w-full max-h-[190px] sm:max-h-[225px] md:max-h-[260px] object-contain block mx-auto rounded-xl"
           />
         </div>
       </section>
 
       {/* ================================================== */}
-      {/* 2. IMAGE BANNER / SLIDESHOW (Compact & crisp)      */}
+      {/* 2. IMAGE BANNER / SLIDESHOW (Centered & compact)   */}
       {/* ================================================== */}
-      <section id="banner" className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 sm:pt-7">
-        <div className="relative overflow-hidden rounded-2xl shadow-[0_14px_38px_-12px_rgba(22,43,40,0.18)] border border-[#E6DFCE] bg-[#162B28] aspect-[16/9] sm:aspect-[21/9] max-h-[280px] sm:max-h-[325px] md:max-h-[360px]">
+      <section id="banner" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 sm:pt-8">
+        <div className="relative w-full max-w-4xl mx-auto overflow-hidden rounded-2xl shadow-[0_14px_38px_-12px_rgba(22,43,40,0.18)] border border-[#E6DFCE] bg-[#162B28] h-[210px] sm:h-[290px] md:h-[340px]">
           {/* Slides */}
           {bannerSlides.map((slide, idx) => (
             <div
