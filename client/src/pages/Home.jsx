@@ -7,10 +7,16 @@ import { siteContent } from '../data/contentData';
 /* ─── Banner slide data ─── */
 const bannerSlides = [
   {
-    src: '/assets/banner_1.jpg',
-    labelEn: 'Community Celebration at Red Fort, Delhi',
-    labelHi: 'लाल किला, दिल्ली में सामुदायिक उत्सव',
-    position: 'center 25%',
+    src: '/assets/cultural_dance_2.jpg',
+    labelEn: 'Traditional Jaunsari Folk Dance & Heritage Attire',
+    labelHi: 'पारंपरिक जौनसारी लोक नृत्य एवं सांस्कृतिक वेशभूषा',
+    position: 'center 40%',
+  },
+  {
+    src: '/assets/cultural_dance_1.jpg',
+    labelEn: 'Traditional Harul Folk Dance — Community Celebration',
+    labelHi: 'पारंपरिक हारुल लोक नृत्य — सामुदायिक उत्सव',
+    position: 'center 45%',
   },
   {
     src: '/assets/banner_2.jpg',
@@ -25,16 +31,10 @@ const bannerSlides = [
     position: 'center 45%',
   },
   {
-    src: '/assets/cultural_dance_1.jpg',
-    labelEn: 'Traditional Harul Folk Dance — Community Celebration',
-    labelHi: 'पारंपरिक हारुल लोक नृत्य — सामुदायिक उत्सव',
-    position: 'center 45%',
-  },
-  {
-    src: '/assets/cultural_dance_2.jpg',
-    labelEn: 'Traditional Jaunsari Folk Dance & Heritage Attire',
-    labelHi: 'पारंपरिक जौनसारी लोक नृत्य एवं सांस्कृतिक वेशभूषा',
-    position: 'center 40%',
+    src: '/assets/banner_1.jpg',
+    labelEn: 'Community Celebration at Red Fort, Delhi',
+    labelHi: 'लाल किला, दिल्ली में सामुदायिक उत्सव',
+    position: 'center 25%',
   },
 ];
 
