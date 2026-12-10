@@ -223,12 +223,12 @@ export const Home = () => {
           </p>
         </div>
 
-        {/* Hero artwork — panoramic heritage illustration */}
-        <div className="w-full relative z-0 mt-2 max-w-4xl mx-auto px-4 pb-3 flex justify-center">
+        {/* Hero artwork — full-width panoramic heritage illustration */}
+        <div className="w-full relative z-0 mt-2">
           <img
             src="/assets/hero_art.jpg"
             alt="Jaunsar-Bawar Heritage Architecture Scene"
-            className="w-full max-h-[190px] sm:max-h-[225px] md:max-h-[260px] object-contain block mx-auto rounded-xl"
+            className="w-full aspect-[2/1] sm:aspect-[2.4/1] object-cover object-[center_52%] block"
           />
         </div>
       </section>
