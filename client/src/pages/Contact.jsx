@@ -82,15 +82,41 @@ export const Contact = () => {
             </div>
           </div>
 
-          {/* Interactive Map Placeholder Container */}
-          <div className="pt-4">
-            <div className="w-full h-44 bg-[#142724] border border-[#2A5349] rounded-2xl flex flex-col items-center justify-center text-center p-4">
-              <MapPin className="w-8 h-8 text-[#F0B941] mb-2" />
-              <span className="text-xs font-mono text-[#F0B941]">[MAP LOCATION PLACEHOLDER]</span>
-              <span className="text-[10px] text-[#DCE7E4]/65 mt-1">Delhi & Jaunsar-Bawar Network</span>
+          {/* Interactive Headquarters Map */}
+          <div className="pt-4 space-y-3">
+
+            <div className="w-full overflow-hidden rounded-2xl border border-[#2A5349] bg-[#142724]">
+
+              <iframe
+                title="JBTWS Delhi Headquarters Map"
+                src={`https://maps.google.com/maps?q=${encodeURIComponent(
+                  siteContent.org.contactLocation
+                )}&z=16&output=embed`}
+                width="100%"
+                height="240"
+                style={{ border: 0, display: 'block' }}
+                allowFullScreen
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
+
             </div>
+
+            <a
+              href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+                siteContent.org.contactLocation
+              )}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 text-xs font-semibold text-[#F0B941] hover:text-[#F7C85C] transition-colors"
+            >
+              <MapPin className="w-4 h-4" />
+              {isHindi ? 'गूगल मैप पर दिशा-निर्देश देखें' : 'Get Directions on Google Maps'}
+            </a>
+
           </div>
-        </div>
+
+        </div> {/* Closing Contact Details Card */}
 
         {/* Contact Message Form */}
         <div className="lg:col-span-7 bg-white border border-[#EAE5D8] rounded-3xl p-8 shadow-xs">

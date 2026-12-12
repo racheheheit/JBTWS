@@ -17,7 +17,31 @@ export const siteContent = {
     contactLocation: "D-11, First Floor, Delhi Citizen CGHS Limited, Plot No-24, Sector-13, Rohini, Rohini Sector 13, North West Delhi, Delhi, 110085",
     nativeRegion: "Jaunsar-Bawar, Dehradun District, Uttarakhand"
   },
-
+  medicalCamp17: {
+    tagEn: "17TH FREE MEDICAL CAMP",
+    tagHi: "17वां निःशुल्क चिकित्सा शिविर",
+  
+    titleEn: "Healthcare for Every Community",
+    titleHi: "हर समुदाय के लिए स्वास्थ्य सेवाएं",
+  
+    descEn: "Jaunsar Bawar Janjatiya Kalyan Samiti, Delhi continues its commitment to accessible healthcare by organising free medical camps, specialist consultations, health screenings and medicine distribution for community members.",
+  
+    descHi: "जौनसार बावर जनजातीय कल्याण समिति, दिल्ली निःशुल्क चिकित्सा शिविरों, विशेषज्ञ परामर्श, स्वास्थ्य जांच एवं दवा वितरण के माध्यम से समुदाय के लिए सुलभ स्वास्थ्य सेवाएं प्रदान करने हेतु प्रतिबद्ध है।",
+  
+    pointsEn: [
+      "Free specialist doctor consultations",
+      "Free essential medicine distribution",
+      "Eye check-ups and blood pressure screening",
+      "Community healthcare awareness"
+    ],
+  
+    pointsHi: [
+      "निःशुल्क विशेषज्ञ डॉक्टर परामर्श",
+      "आवश्यक दवाओं का निःशुल्क वितरण",
+      "नेत्र जांच एवं रक्तचाप परीक्षण",
+      "सामुदायिक स्वास्थ्य जागरूकता"
+    ]
+  },
   hero: {
     badgeEn: "CULTURAL ARCHIVE • COMMUNITY WELFARE",
     badgeHi: "सांस्कृतिक धरोहर • सामुदायिक कल्याण",

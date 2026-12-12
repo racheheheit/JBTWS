@@ -96,7 +96,7 @@ export const Culture = () => {
 
       {/* 8 Cultural Sections Grid */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-        {siteContent.culturalCategories.map((cat, idx) => (
+        {siteContent.heritage.cards.map((cat, idx) => (
           <div
             key={cat.id || idx}
             className="bg-white border border-[#EAE5D8] rounded-2xl overflow-hidden card-editorial flex flex-col justify-between"

@@ -16,7 +16,8 @@ import {
 import { Link } from 'react-router-dom';
 import { useLanguage } from '../context/LanguageContext';
 import { siteContent } from '../data/contentData';
-
+import heroNew from '../assets/heronew.png';
+import heroHindi from '../assets/heroHindi.png';
 /* ─── Banner slide data ─── */
 const bannerSlides = [
   {
@@ -192,37 +193,24 @@ export const Home = () => {
       {/* 1. HERO SECTION (Compact, bright & refined)        */}
       {/* ================================================== */}
       <section
-        id="heronew"
-        className="relative w-full bg-linear-to-b from-[#FFFFFF] via-[#FCF8EE] to-[#F4EFE1] overflow-hidden pt-4 sm:pt-5 pb-0 border-b border-[#EAE3D2]"
+        id="hero"
+        className="relative w-full bg-[#FCF8EE] overflow-hidden pt-0 pb-0 border-b border-[#EAE3D2]"
       >
-        <div className="max-w-3xl mx-auto px-4 sm:px-6 relative z-10 text-center flex flex-col items-center">
-          {/* Eyebrow */}
-          <div className="inline-flex items-center gap-2 mb-1.5">
-            <span className="w-5 h-0.5 bg-[#F0B941] rounded-full" />
-            <span className="text-[10px] sm:text-[11px] font-mono font-bold tracking-[0.2em] uppercase text-[#C98A18]">
-              {isHindi ? 'जौनसार बावर • दिल्ली' : 'JAUNSAR BAWAR • DELHI'}
-            </span>
-            <span className="w-5 h-0.5 bg-[#F0B941] rounded-full" />
-          </div>
-
-        </div>
-
         {/* Hero artwork — full-width panoramic heritage illustration */}
-        <div className="w-full relative z-0 mt-2">
-          <img
-            src="/assets/heronew.png"
-            alt="Jaunsar-Bawar Heritage Architecture Scene"
-            className="w-full aspect-2/1 sm:aspect-[2.4/1] object-cover object-[center_52%] block"
-          />
-        </div>
+        <div className="w-full relative  z-0 mt-0">
+  <img
+    src={isHindi? heroHindi : heroNew}
+    alt="Jaunsar-Bawar"
+    className="w-full h-auto object-contain block"
+  />
+</div>
       </section>
 
       {/* ================================================== */}
       {/* 2. IMAGE BANNER / SLIDESHOW (Centered & compact)   */}
       {/* ================================================== */}
       <section id="banner" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 sm:pt-8">
-        <div className="relative w-full max-w-4xl mx-auto overflow-hidden rounded-2xl shadow-[0_14px_38px_-12px_rgba(22,43,40,0.18)] border border-[#E6DFCE] bg-[#162B28] h-[210px] sm:h-[290px] md:h-[340px]">
-          {/* Slides */}
+      <div className="relative w-full max-w-4xl mx-auto overflow-hidden rounded-2xl shadow-[0_14px_38px_-12px_rgba(22,43,40,0.18)] border border-[#E6DFCE] bg-[#162B28] h-[210px] sm:h-[290px] md:h-[340px]">          {/* Slides */}
           {bannerSlides.map((slide, idx) => (
             <div
               key={idx}
@@ -426,7 +414,7 @@ export const Home = () => {
                 <Link
                   key={idx}
                   to={card.to}
-                  className="group relative overflow-hidden rounded-2xl border border-[#EAE5D8] shadow-xs hover:shadow-xl transition-all duration-300 aspect-[4/3] bg-[#162B28]"
+                  className="group relative overflow-hidden rounded-2xl border border-[#EAE5D8] shadow-xs hover:shadow-xl transition-all duration-300 aspect-4/3 bg-[#162B28]"
                 >
                   <img
                     src={card.image}
