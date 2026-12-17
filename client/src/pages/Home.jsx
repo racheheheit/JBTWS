@@ -284,37 +284,56 @@ export const Home = () => {
           </div>
         </div>
       </section>
+{/*navigations to pages*/} 
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+          <div className="text-center space-y-2">
+            <div className="inline-flex items-center gap-2.5">
+              <span className="w-6 h-0.5 bg-[#F0B941] rounded-full" />
+              <span className="text-xs font-mono font-bold tracking-widest text-[#C98A18] uppercase">
+                {isHindi ? 'संस्कृति एवं सेवा' : 'CULTURE & COMMUNITY'}
+              </span>
+              <span className="w-6 h-0.5 bg-[#F0B941] rounded-full" />
+            </div>
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-serif font-semibold text-[#162B28]">
+              {isHindi ? 'हमारी विरासत और पहल' : 'Celebrating Our Roots'}
+            </h2>
+          </div>
 
-      {/* ================================================== */}
-      {/* 3. FOUR-PILLAR BRIGHT FEATURE STRIP                */}
-      {/* ================================================== */}
-      <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mt-8 sm:mt-10">
-        <div className="bg-white border border-[#EAE5D8] rounded-2xl shadow-xs grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-[#EAE5D8] overflow-hidden">
-          {featureStrip.map((item, idx) => {
-            const Icon = item.icon;
-            return (
-              <Link
-                key={idx}
-                to={item.to}
-                className="group flex items-center gap-3.5 px-5 py-4 hover:bg-[#FCF9F0] transition-colors"
-              >
-                <div className={`w-10 h-10 rounded-xl flex items-center justify-center shrink-0 transition-transform group-hover:scale-105 ${item.iconBg}`}>
-                  <Icon className="w-5 h-5" />
-                </div>
-                <div className="min-w-0">
-                  <h3 className="text-sm font-serif font-bold text-[#162B28] group-hover:text-[#1B4D3E] transition-colors truncate">
-                    {isHindi ? item.titleHi : item.titleEn}
-                  </h3>
-                  <p className="text-xs text-[#5D6E6A] truncate">
-                    {isHindi ? item.subHi : item.subEn}
-                  </p>
-                </div>
-              </Link>
-            );
-          })}
-        </div>
-      </section>
-
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {highlightCards.map((card, idx) => {
+              const Icon = card.icon;
+              return (
+                <Link
+                  key={idx}
+                  to={card.to}
+                  className="group relative overflow-hidden rounded-2xl border border-[#EAE5D8] shadow-xs hover:shadow-xl transition-all duration-300 aspect-4/3 bg-[#162B28]"
+                >
+                  <img
+                    src={card.image}
+                    alt={card.titleEn}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div className="absolute inset-0 bg-linear-to-t from-[#10201E]/90 via-[#10201E]/25 to-transparent flex items-end p-4">
+                    <div className="flex items-center gap-2.5">
+                      <div className="w-8 h-8 rounded-lg bg-[#F0B941] text-[#162B28] flex items-center justify-center shrink-0 shadow">
+                        <Icon className="w-4 h-4" />
+                      </div>
+                      <div>
+                        <h3 className="text-sm font-serif font-bold text-white leading-tight">
+                          {isHindi ? card.titleHi : card.titleEn}
+                        </h3>
+                        <p className="text-[11px] text-[#DCE7E4]">
+                          {isHindi ? card.subHi : card.subEn}
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </Link>
+              );
+            })}
+          </div>
+        </section>
+    
       {/* Main body content sections */}
       <div className="space-y-16 md:space-y-20 mt-12 md:mt-16">
         {/* ================================================== */}
@@ -387,58 +406,6 @@ export const Home = () => {
                 })}
               </div>
             </div>
-          </div>
-        </section>
-
-        {/* ================================================== */}
-        {/* 5. CELEBRATING OUR ROOTS (4-Card Highlight Row)    */}
-        {/* ================================================== */}
-        <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-          <div className="text-center space-y-2">
-            <div className="inline-flex items-center gap-2.5">
-              <span className="w-6 h-0.5 bg-[#F0B941] rounded-full" />
-              <span className="text-xs font-mono font-bold tracking-widest text-[#C98A18] uppercase">
-                {isHindi ? 'संस्कृति एवं सेवा' : 'CULTURE & COMMUNITY'}
-              </span>
-              <span className="w-6 h-0.5 bg-[#F0B941] rounded-full" />
-            </div>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-serif font-semibold text-[#162B28]">
-              {isHindi ? 'हमारी विरासत और पहल' : 'Celebrating Our Roots'}
-            </h2>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            {highlightCards.map((card, idx) => {
-              const Icon = card.icon;
-              return (
-                <Link
-                  key={idx}
-                  to={card.to}
-                  className="group relative overflow-hidden rounded-2xl border border-[#EAE5D8] shadow-xs hover:shadow-xl transition-all duration-300 aspect-4/3 bg-[#162B28]"
-                >
-                  <img
-                    src={card.image}
-                    alt={card.titleEn}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-                  <div className="absolute inset-0 bg-linear-to-t from-[#10201E]/90 via-[#10201E]/25 to-transparent flex items-end p-4">
-                    <div className="flex items-center gap-2.5">
-                      <div className="w-8 h-8 rounded-lg bg-[#F0B941] text-[#162B28] flex items-center justify-center shrink-0 shadow">
-                        <Icon className="w-4 h-4" />
-                      </div>
-                      <div>
-                        <h3 className="text-sm font-serif font-bold text-white leading-tight">
-                          {isHindi ? card.titleHi : card.titleEn}
-                        </h3>
-                        <p className="text-[11px] text-[#DCE7E4]">
-                          {isHindi ? card.subHi : card.subEn}
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                </Link>
-              );
-            })}
           </div>
         </section>
 

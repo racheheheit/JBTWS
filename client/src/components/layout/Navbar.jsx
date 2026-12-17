@@ -54,8 +54,9 @@ export const Navbar = () => {
       children: [
         { path: '/healthcare', labelEn: 'Medical Camp', labelHi: 'चिकित्सा शिविर' },
         { path: '/education',  labelEn: 'Education',    labelHi: 'शिक्षा' },
-        { path: '/events',     labelEn: 'Social Drives', labelHi: 'सामाजिक अभियान' },
         { path: '/culture',    labelEn: 'Cultural Events', labelHi: 'सांस्कृतिक उत्सव' },
+        { path: '/events',     labelEn: 'Social Drives', labelHi: 'सामाजिक अभियान' }
+       ,
       ],
     },
     {
